@@ -1,18 +1,18 @@
-let taps = 0
+let characters = 0
 
 export function register(on) {
 	on('session.start', async ($, event, next) => {
-		// Register the `/keys` command
+		// Register the `/prompt-chars-count` command
 		await $.command.register({
-			name: 'keys',
-			description: 'Return tap count during this session (alias)'
+			name: 'prompt-chars-count',
+			description: 'Return the character count of your prompts during this session'
 		})
 
 		return next(event)
 	})
 
 	on('prompt.submit', async ($, event, next) => {
-		taps += event.text.length
+		characters += event.text.length
 
 		$.ui.invalidate('ui.render')
 
@@ -20,12 +20,12 @@ export function register(on) {
 	})
 
 	on('ui.render', { component: 'Spinner'}, async ($, event, next) => {
-		return next({ ...event, props: { ...event.props, suffix: ' · taps: ' + taps + '…' } })
+		return next({ ...event, props: { ...event.props, suffix: ' · chars: ' + characters + '…' } })
 	})
 
-	on('command.run', { command: 'keys' }, async () => {
+	on('command.run', { command: 'prompt-chars-count' }, async () => {
 		return {
-			text: `You pressed ${taps} taps during this session`
+			text: `You sent ${characters} prompt characters during this session`
 		}
 	})
 }

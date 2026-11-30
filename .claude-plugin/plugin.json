@@ -1,8 +1,8 @@
 {
-	"name": "key-counter",
-	"display-name": "Keyboard touch counter",
-	"version": "0.2.1",
-	"description": "A simple mod that count every keyboard touch",
+	"name": "prompt-chars-count",
+	"display-name": "Prompt length counter",
+	"version": "0.3.0",
+	"description": "A simple mod that counts the characters of your prompts during a session",
 	"author": {
 		"name": "Adolfo Vera Blasco"
 	},

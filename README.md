@@ -1,3 +1,3 @@
-# Key Counter Mod
+# Prompt Characters Counter
 
 The readme file...

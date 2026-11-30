@@ -1,5 +1,5 @@
 {
-	"description": "This mod count every key tap on your keyboard",
+	"description": "This mod counts the characters of your prompts during a session",
 	"modules": [
 		"./counter.ts"
 	]
