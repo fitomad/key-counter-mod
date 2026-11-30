@@ -1,0 +1,6 @@
+{
+	"description": "This mod count every key tap on your keyboard",
+	"modules": [
+		"./counter.ts"
+	]
+}
