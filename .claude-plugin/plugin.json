@@ -1,10 +1,12 @@
 {
 	"name": "prompt-chars-count",
-	"display-name": "Prompt length counter",
-	"version": "0.3.0",
+	"displayName": "Prompt length counter",
+	"version": "0.3.1",
 	"description": "A simple mod that counts the characters of your prompts during a session",
 	"author": {
 		"name": "Adolfo Vera Blasco"
 	},
-	"repository": "https://github.com/fitomad/key-counter-mod"
+	"repository": "https://github.com/fitomad/key-counter-mod",
+	"license": "MIT",
+	"icon": ".claude-plugin/icon.png"
 }
